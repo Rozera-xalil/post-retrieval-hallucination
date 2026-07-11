@@ -84,7 +84,7 @@ across several models in one sitting is actually practical.
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/<your-username>/evidence-utilization-checker.git
+git clone https://github.com/Rozera-xalil/post-retrieval-hallucination/evidence-utilization-checker.git
 cd evidence-utilization-checker
 jupyter notebook evidence_utilization_checker.ipynb
 ```
@@ -147,11 +147,6 @@ This is a proof of concept, not a production benchmark:
 
 Contributions and issues welcome — especially additional test cases that break the current approach.
 
-## 📄 License
-
-MIT — see [LICENSE](LICENSE).
-
----
 
 <div align="center">
 <sub>Companion project to <em>"Perfect Retrieval, Wrong Answer: The Hidden Hallucination Layer Nobody Talks About"</em></sub>
